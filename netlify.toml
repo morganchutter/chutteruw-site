@@ -97,12 +97,14 @@
   status = 301
 [[redirects]]
   from = "/prods"
-  to = "/#products"
+  to = "/products.html"
   status = 301
+  force = true
 [[redirects]]
   from = "/products"
-  to = "/#products"
+  to = "/products.html"
   status = 301
+  force = true
 [[redirects]]
   from = "/cgl"
   to = "/#products"
@@ -149,8 +151,9 @@
   status = 301
 [[redirects]]
   from = "/Products.aspx"
-  to = "/#products"
+  to = "/products.html"
   status = 301
+  force = true
 [[redirects]]
   from = "/CGLHighlights.aspx"
   to = "/#products"
