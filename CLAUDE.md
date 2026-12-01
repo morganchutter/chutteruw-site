@@ -182,7 +182,21 @@ itself; nothing sets them. What was changed to steer it:
   carry `rel="noopener nofollow"`. It can only be taken out of Google outright
   with Search Console > Removals (about six months) or a noindex on the portal
   itself; not done, Morgan's call.
-- Not done: no re-crawl requested in Search Console.
+- Re-crawl requested 2026-12-01 in Search Console (Morgan: "request the re-crawl"):
+  home, mako.html and products.html each "added to a priority crawl queue"
+  (products.html read "URL is not on Google" before the request).
+- Search Console readings 2026-12-01, last 3 months: 1.32K clicks, 7.84K
+  impressions, average position 6.2; 37 pages indexed. Top queries: chutter 369
+  clicks, chutter underwriting 256, **chutter broker login 107**, chutter
+  insurance 89, mako insurance 14. Top pages: home 924 clicks, **the buydown
+  portal login 153** (second), mako.html 133, applications.html 64,
+  water-damage-deductible.html 48. So the Login sitelink is in real use; told
+  Morgan before any removal. The 11 "Not found (404)" rows are the old Wix URLs
+  (/contact-us, /e-o, /property, /cgl, /careers, /about-us, /prods ...); all now
+  301 (checked by curl), Validate Fix not clicked.
+- Seen, not changed: Netlify Pretty URLs serves every internal link without
+  `.html` (`/mako`, `/products`), and the forced redirects then 301 each one back
+  to the `.html` address, so every internal link goes through a redirect.
 
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
