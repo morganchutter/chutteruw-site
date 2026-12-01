@@ -258,7 +258,8 @@ reverts it.
   auto-quote, and do not mention referral classes at all.
 - Never invent a staff name, title or figure. The staff directory is at
   `S:\Public\Chutter Land\STAFF DIRECTORY.xlsx`. Ivan Yanchev's team card was
-  removed 2026-09-25 per Morgan; do not re-add him.
+  removed 2026-09-25 per Morgan; do not re-add him. Jay Dhawan's card was removed 2026-12-01 per
+  Morgan (he came off the apps 2026-11-26); do not re-add him.
 - Mako messaging mirrors the quotemako.com hero (2026-09-25, per Morgan):
   headline "Quote a CGL in seconds.", email-first lede ("Mako reads it,
   underwrites the risk", never "classifies", per Morgan 2026-10-07), buttons **Get
