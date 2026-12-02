@@ -238,6 +238,26 @@ five suggestions of 12-01):
   login.html, life-sciences-insurance.html and technology-eo-cyber-insurance.html
   each read "URL is not on Google" and were "added to a priority crawl queue".
 
+**Search Console audit 2026-12-02** (Morgan: "anything else you can do to improve
+search results?"; read only, nothing changed). Last 3 months: non-brand searches
+gave 23 clicks on about 1,100 impressions (226 of the 241 reported queries);
+everything else is people searching Chutter. Non-brand demand: life sciences
+(44 queries, 423 impressions, 0 clicks, positions 13 to 30) and technology E&O
+application (26 queries, 242 impressions, 4 clicks, positions 13 to 18). Google
+was showing the application PDFs for these (Life Sciences PDF 668 impressions at
+14.7, Technology PDF 647 at 10.3; A&E PDF 100 at 11.1; Design-Build PDF 90 at
+8.2), which is what the two line pages are for. By country: Canada 3,631
+impressions, United States 2,126 (some life sciences searches are American).
+Page impressions on hot roofing / rented condo are mostly sitelinks under brand
+searches, not their own rankings. Links report: 98 external links, 94 to the home
+page (canadianunderwriter.ca 13, insurancebusinessmag.com 13, truenorthce.ca 7,
+capstoneins.ca 6, linkedin.com 6). On-page audit clean: every page has one H1, a
+title, a description under 160, alt text. PDF title metadata: the Mortgage Broker
+E&O PDF is titled "CPPX -CMPL APPLICATION.docx" and Vacant Dwelling has no title
+(both show as-is in Google); not fixed yet. Suggested to Morgan, none approved
+yet: fix those two PDF titles, facts-only line pages for A&E and Design-Build, a
+Cicily-approved FAQ on the life sciences page, more inbound links.
+
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
 chutteruw.com for the Chutter Claude Team organization (status Verified,
