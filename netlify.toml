@@ -110,6 +110,16 @@
   status = 301
   force = true
 [[redirects]]
+  from = "/architects-engineers-insurance"
+  to = "/architects-engineers-insurance.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/design-build-insurance"
+  to = "/design-build-insurance.html"
+  status = 301
+  force = true
+[[redirects]]
   from = "/mako"
   to = "/mako.html"
   status = 301

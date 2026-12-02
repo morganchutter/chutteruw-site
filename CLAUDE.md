@@ -52,6 +52,8 @@ Google Search Console verification token) is safe and does not disturb SPF.
 | `login.html` | Broker Login: sign-in links for Mako, the buydown portal, Rented Condo, Office Package and USLI (last) |
 | `life-sciences-insurance.html` | Life sciences liability line page (copy from the approved 2026-10 specialty blast) |
 | `technology-eo-cyber-insurance.html` | Technology E&O + Cyber line page (facts from the application form only) |
+| `architects-engineers-insurance.html` | A&E professional liability line page (facts from the application form only) |
+| `design-build-insurance.html` | Design-Build professional liability line page (facts from the application form only) |
 | `applications.html` | Broker application PDFs: casualty, property, E&O, EIL (`#eil`), plus renewals |
 | `hot-roofing-insurance.html` | SEO landing page for hot roofing CGL |
 | `water-damage-deductible.html` | Water damage deductible buydown |
@@ -254,9 +256,34 @@ page (canadianunderwriter.ca 13, insurancebusinessmag.com 13, truenorthce.ca 7,
 capstoneins.ca 6, linkedin.com 6). On-page audit clean: every page has one H1, a
 title, a description under 160, alt text. PDF title metadata: the Mortgage Broker
 E&O PDF is titled "CPPX -CMPL APPLICATION.docx" and Vacant Dwelling has no title
-(both show as-is in Google); not fixed yet. Suggested to Morgan, none approved
-yet: fix those two PDF titles, facts-only line pages for A&E and Design-Build, a
-Cicily-approved FAQ on the life sciences page, more inbound links.
+(both showed as-is in Google). Suggested to Morgan: fix those two PDF titles,
+facts-only line pages for A&E and Design-Build, a FAQ on the life sciences page,
+more inbound links.
+
+**Done 2026-12-02** (Morgan: "do 1 and 2. for 3 didnt we do a lifesciences ad email
+blast with this info"):
+- PDF titles: neither file has a builder (the Mortgage Brokers form is D&E's
+  "CPPX - CMPL" application exported from Google Docs; Vacant Dwelling is a Word
+  export, author "Lino"), so the metadata was set in place with pypdf: titles
+  "Mortgage Brokers E&O Application" and "Vacant Dwelling Application", author
+  Chutter Underwriting Services, stale XMP block dropped. Pages, form fields (152
+  and 80) and page text checked identical. Neither has an S: drive copy.
+- `architects-engineers-insurance.html` and `design-build-insurance.html`, built
+  like the technology page from what each application form says: the 19
+  disciplines the A&E form lists, the six contract types and four contractor types
+  the Design-Build form lists, each form's sections and page count (8 and 13), and
+  the A&E form's own rule that design-build needs the separate application. No
+  limits, no project-sector lists (those read as appetite), no appetite claims.
+  Both go to specialty@. Linked from products.html `#guides`, the E&O card note on
+  home + products, applications.html, the sitemap and forced redirects. Generator:
+  scratchpad `build_line_pages2.py` (one-off; edit the pages directly from now on).
+- Life sciences FAQ (`#faq`, six questions + `FAQPage` structured data): every
+  answer restates the approved 2026-10 blast (cover, who we write, clinical trials
+  at every phase, up to $5M with higher on request, extensions, how to submit).
+  No Cicily review needed because nothing new is claimed; anything beyond the
+  blast does need her.
+- The line pages' CTA band no longer repeats `id="submit"`.
+- Still open from the audit: more inbound links (Morgan's side).
 
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
