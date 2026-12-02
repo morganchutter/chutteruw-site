@@ -234,6 +234,9 @@ five suggestions of 12-01):
 - Nav has eight links now: `styles.css` hides the row for the hamburger menu up to
   1000px (was 768px) and tightens it from 1001 to 1200px.
 - Search Console: "Validate fix" started on the Not found (404) rows.
+- Crawl requested 2026-12-02 (Morgan: "request the crawl for the new pages"):
+  login.html, life-sciences-insurance.html and technology-eo-cyber-insurance.html
+  each read "URL is not on Google" and were "added to a priority crawl queue".
 
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
