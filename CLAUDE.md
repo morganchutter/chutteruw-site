@@ -283,6 +283,8 @@ blast with this info"):
   No Cicily review needed because nothing new is claimed; anything beyond the
   blast does need her.
 - The line pages' CTA band no longer repeats `id="submit"`.
+- Crawl requested the same day for both new pages (each "URL is not on Google",
+  then "added to a priority crawl queue"). Commit 843664d, verified live.
 - Still open from the audit: more inbound links (Morgan's side).
 
 Other TXT records at the root that must stay (2026-09-25):
