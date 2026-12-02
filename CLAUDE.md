@@ -48,8 +48,8 @@ Google Search Console verification token) is safe and does not disturb SPF.
 |---|---|
 | `index.html` | Home. Hero + online-quoting grid, About, Mako band, Products, Why Chutter, Team, Claims, Contact, Careers |
 | `mako.html` | Mako landing page ("AI Powered Quote Engine", quotemako.com) |
-| `products.html` | Products hub: the home page's Products cards word for word (`#lines`), online quoting (`#programs`), line guides (`#guides`). No USLI on it |
-| `login.html` | Broker Login: sign-in links for Mako, the buydown portal, Rented Condo and Office Package. No USLI |
+| `products.html` | Products hub: the home page's Products cards word for word (`#lines`), online quoting (`#programs`), line guides (`#guides`). USLI listed last |
+| `login.html` | Broker Login: sign-in links for Mako, the buydown portal, Rented Condo, Office Package and USLI (last) |
 | `life-sciences-insurance.html` | Life sciences liability line page (copy from the approved 2026-10 specialty blast) |
 | `technology-eo-cyber-insurance.html` | Technology E&O + Cyber line page (facts from the application form only) |
 | `applications.html` | Broker application PDFs: casualty, property, E&O, EIL (`#eil`), plus renewals |
@@ -207,8 +207,14 @@ five suggestions of 12-01):
   query). Mako -> quotemako.com/login, buydown -> the portal `/p/login` (nofollow),
   Rented Condo + Office Package -> chutterprograms.com, plus the three sign-up links.
   "Login" is the last nav item on every page and "Broker Login" is in the footers.
-- **Do not promote USLI** (per Morgan): it is not on login.html or products.html.
-  Its own page, the home quick-box and the home footer link were left as they were.
+- **USLI stays on the site, listed last** (Morgan 2026-12-02: "i still want USLI on
+  the site, just not the first thing you see on google"). "Don't push usli" had
+  first been read as take it off the new pages; corrected the same day: the USLI
+  Web Quoting card is back on products.html `#programs` and added to login.html
+  `#portals` (-> chutteruw.usli.ca), last in each, as it is last in the home
+  quick-boxes, the home footer Tools list and the sitemap. Keep it out of the nav,
+  page titles, meta descriptions and structured data of other pages, and never
+  list it ahead of Mako or the Chutter programs. Do not noindex it.
 - Pretty URLs OFF in `netlify.toml` (`[build.processing.html] pretty_urls = false`):
   internal links are now served as written (`mako.html`), with no 301 hop. The
   forced extensionless redirects stay for old links. Ignore the older note above
