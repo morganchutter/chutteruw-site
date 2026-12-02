@@ -48,7 +48,10 @@ Google Search Console verification token) is safe and does not disturb SPF.
 |---|---|
 | `index.html` | Home. Hero + online-quoting grid, About, Mako band, Products, Why Chutter, Team, Claims, Contact, Careers |
 | `mako.html` | Mako landing page ("AI Powered Quote Engine", quotemako.com) |
-| `products.html` | Products hub: the home page's Products cards word for word (`#lines`) + online quoting links (`#programs`) |
+| `products.html` | Products hub: the home page's Products cards word for word (`#lines`), online quoting (`#programs`), line guides (`#guides`). No USLI on it |
+| `login.html` | Broker Login: sign-in links for Mako, the buydown portal, Rented Condo and Office Package. No USLI |
+| `life-sciences-insurance.html` | Life sciences liability line page (copy from the approved 2026-10 specialty blast) |
+| `technology-eo-cyber-insurance.html` | Technology E&O + Cyber line page (facts from the application form only) |
 | `applications.html` | Broker application PDFs: casualty, property, E&O, EIL (`#eil`), plus renewals |
 | `hot-roofing-insurance.html` | SEO landing page for hot roofing CGL |
 | `water-damage-deductible.html` | Water damage deductible buydown |
@@ -95,7 +98,7 @@ Two fixes are in place, keep both:
 
 1. CSS, HTML and PDFs are served `public, max-age=0, must-revalidate`. Netlify's
    ETags make an unchanged file a cheap 304. PNGs get one day, without `immutable`.
-2. Every page links the stylesheet as **`styles.css?v=3`** (bumped 2026-09-25). `immutable` cannot be
+2. Every page links the stylesheet as **`styles.css?v=4`** (v=3 2026-09-25, v=4 2026-12-02). `immutable` cannot be
    revoked from browsers that already cached it, so the query string is the only
    way to reach visitors who loaded the site earlier. **If CSS ever appears stale
    again, bump that number across all pages in one pass.**
@@ -197,6 +200,34 @@ itself; nothing sets them. What was changed to steer it:
 - Seen, not changed: Netlify Pretty URLs serves every internal link without
   `.html` (`/mako`, `/products`), and the forced redirects then 301 each one back
   to the `.html` address, so every internal link goes through a redirect.
+
+**SEO batch 2026-12-02** (Morgan: "do them all - don't push usli though", after the
+five suggestions of 12-01):
+- `login.html` Broker Login page (Search Console: "chutter broker login" is the #3
+  query). Mako -> quotemako.com/login, buydown -> the portal `/p/login` (nofollow),
+  Rented Condo + Office Package -> chutterprograms.com, plus the three sign-up links.
+  "Login" is the last nav item on every page and "Broker Login" is in the footers.
+- **Do not promote USLI** (per Morgan): it is not on login.html or products.html.
+  Its own page, the home quick-box and the home footer link were left as they were.
+- Pretty URLs OFF in `netlify.toml` (`[build.processing.html] pretty_urls = false`):
+  internal links are now served as written (`mako.html`), with no 301 hop. The
+  forced extensionless redirects stay for old links. Ignore the older note above
+  about Netlify rewriting `href="foo.html"` to `/foo`; that no longer happens.
+- Line pages: `life-sciences-insurance.html` uses the approved life sciences blast
+  copy (chutter-ai `scripts/assets/specialty-life-sciences-2026-10.html`: up to $5M,
+  all trial phases, the who-we-write / cover / extensions lists, Cicily as the
+  underwriter contact) minus its "we'll tell you quickly" line. No approved copy
+  exists for technology, so `technology-eo-cyber-insurance.html` states only what
+  the application itself says (three coverages, the revenue categories it lists,
+  its sections); no limits, no appetite claims. Both link their application PDFs
+  and go to specialty@. Linked from products.html `#guides`, the E&O card's
+  detail on home + products, and the E&O section of applications.html.
+- EIL card ("Environmental Impairment Liability") added to the Products cards on
+  BOTH index.html and products.html (keep the two sets identical): CPL on a
+  practice policy basis, SPL with tank and piping supplements, to liability@.
+- Nav has eight links now: `styles.css` hides the row for the hamburger menu up to
+  1000px (was 768px) and tightens it from 1001 to 1200px.
+- Search Console: "Validate fix" started on the Not found (404) rows.
 
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies

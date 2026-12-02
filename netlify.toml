@@ -40,6 +40,13 @@
 # their ranking to the matching page on this site instead of dropping it on a 404.
 # force = true where Netlify's pretty-URL lookup would otherwise serve a
 # duplicate of the .html page at the extensionless path.
+# Serve internal links as written (mako.html, not /mako): with Pretty URLs on, every
+# internal link was rewritten to the short form and then 301'd back by the rules below.
+[build.processing]
+  skip_processing = false
+[build.processing.html]
+  pretty_urls = false
+
 [[redirects]]
   from = "/applications"
   to = "/applications.html"
@@ -80,6 +87,26 @@
 [[redirects]]
   from = "/hot-roofing-insurance"
   to = "/hot-roofing-insurance.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/login"
+  to = "/login.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/broker-login"
+  to = "/login.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/life-sciences-insurance"
+  to = "/life-sciences-insurance.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/technology-eo-cyber-insurance"
+  to = "/technology-eo-cyber-insurance.html"
   status = 301
   force = true
 [[redirects]]

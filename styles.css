@@ -1856,3 +1856,30 @@ h3 { font-size: 1.05rem; font-weight: 600; }
   .mako-channel-link { align-items: flex-start; }
   .mcl-arrow { display: none; }
 }
+
+/* Nav: eight links (Login added 2026-12-02). Labels never wrap; the hamburger menu
+   takes over below 1000px, where the row no longer fits beside the logo and button. */
+.nav-links a { white-space: nowrap; }
+@media (min-width: 769px) and (max-width: 1000px) {
+  .nav-links, .nav-cta { display: none; }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    padding: 20px 24px;
+    gap: 16px;
+    border-top: 1px solid #e6ebf1;
+    box-shadow: var(--shadow-lg);
+  }
+  .nav-links.open a { color: #12395A; font-size: 1rem; }
+  .mobile-toggle { display: flex; }
+}
+@media (min-width: 1001px) and (max-width: 1200px) {
+  .nav-links { gap: 18px; }
+  .nav-links a { font-size: .86rem; }
+  .navbar .logo-img { height: 56px; }
+}
