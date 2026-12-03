@@ -304,6 +304,20 @@ reviewed, they are just empty. Removing the profile only gives up management: th
 listing and its reviews can stay. Told Morgan the options: report the two written
 reviews (low odds, both are from policyholders), reply to them, ask brokers for
 reviews. Nothing done on the profile.
+Old address traced 2026-12-03 (Morgan: "can you fix the address?"). This site is
+clean (HTML + all 34 PDFs scanned for Harbourside / North Vancouver / V7P) and the
+Google Business Profile, Canadian Underwriter InsMarketer page and Insurance
+Business "companies" page all show 321 Water Street. The old #401 - 850 Harbourside
+Drive, North Vancouver address is on: Insurance Business profile
+insurancebusinessmag.com/ca/best-insurance/c/310358/ (a 2021 profile; the source
+Google's AI summary cites), two old renewal forms on cdn-res.keymedia.com (CGL and
+Excess / Umbrella Renewal Information), the IBC Brokers on MGAs 2023 feature,
+Yellow Pages listing 104421339, MapQuest ("Chutter Insurance Holdings"), Cylex,
+cdncompanies.com, canadacompanies.net, cybo.com. None can be edited from here
+without emailing the publisher or claiming the listing in Chutter's name; draft
+email to Insurance Business given to Morgan, waiting on his go-ahead and a contact.
+Google blocked the built-in browser with a CAPTCHA after about ten searches; use
+Bing there, or Morgan's Chrome for Google.
 
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
