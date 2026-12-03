@@ -287,6 +287,17 @@ blast with this info"):
   then "added to a priority crawl queue"). Commit 843664d, verified live.
 - Still open from the audit: more inbound links (Morgan's side).
 
+**Google reviews reading 2026-12-03** (Morgan: "how does spgcanada.ca not have a google
+star rating?"; read only, nothing changed). Stars beside a business in Google come
+from its Business Profile reviews, not from the website. Chutter's profile shows 3.9
+from 8 reviews: two written complaints from policyholders (a rental-property top-up
+policy 4 years ago, a cancellation charge a year ago) and six ratings with no text.
+SPG Canada's two profiles (700 W Georgia, Langley) each read "No reviews": they are
+new listings from the August 2025 rebrand, and the old Cansure listing still shows
+3.3 from 18. Reviews cannot be switched off. Also seen: Google's AI Overview for
+"Chutter Underwriting Services" gives the address as #401 - 850 Harbourside Drive,
+North Vancouver; that address is nowhere on this site (grep clean), source not traced.
+
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
 chutteruw.com for the Chutter Claude Team organization (status Verified,
