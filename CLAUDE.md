@@ -297,6 +297,13 @@ new listings from the August 2025 rebrand, and the old Cansure listing still sho
 3.3 from 18. Reviews cannot be switched off. Also seen: Google's AI Overview for
 "Chutter Underwriting Services" gives the address as #401 - 850 Harbourside Drive,
 North Vancouver; that address is nowhere on this site (grep clean), source not traced.
+Morgan the same day: he would prefer no reviews and no option to review (Chutter deals
+only with licensed brokers, not the public). Google has no such setting (its help
+forum answers say reviews cannot be disabled on a profile); SPG's listings can be
+reviewed, they are just empty. Removing the profile only gives up management: the
+listing and its reviews can stay. Told Morgan the options: report the two written
+reviews (low odds, both are from policyholders), reply to them, ask brokers for
+reviews. Nothing done on the profile.
 
 Other TXT records at the root that must stay (2026-09-25):
 `anthropic-domain-verification-6xkwgs=E1Me7ZoLOZl4irtvFJEeUpf29` verifies
