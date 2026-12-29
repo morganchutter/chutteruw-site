@@ -333,6 +333,10 @@ Wix DNS panel gotcha: the domains page renders in a same-origin iframe and
 style URLs 404. Save via the row's Save button; the record is live at
 `ns14/ns15.wixdns.net` within seconds.
 
+Careers "Get in Touch" button (home `#careers`) mails liability@chutteruw.com since
+2026-12-29 (per Morgan; it was info@). info@ is still the email in the home page's
+structured data and in the contact form's "Send failed" fallback text; not asked.
+
 ## Privacy policy — link removed 2026-09-22, handle carefully
 
 Page footers used to link a Privacy Policy PDF that lived on Wix. The URL 404s
